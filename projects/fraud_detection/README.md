@@ -79,4 +79,4 @@ The dashboard compares fraud counts by transaction type and displays test scores
 
 See [the project walkthrough](docs/project_walkthrough.md) and [the API guide](docs/api_guide.md) for a plain-language explanation.
 
-This project folder is the refreshed Fraud Detection version in this repository: [Fraud Detection project files](https://github.com/Revanth-Chetpelli/Revanth/tree/main/projects/fraud_detection).
+The [existing Fraud Graph GitHub page](https://github.com/Revanth-Chetpelli/Revanth/tree/main/fraud-graph) is the previously published version. This refreshed `fraud_detection` package is included in the companion submission ZIP and has not yet been pushed.
