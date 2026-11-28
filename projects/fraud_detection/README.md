@@ -22,15 +22,17 @@ The interactive API page is shown in [the API guide](docs/api_guide.md).
 
 ```text
 fraud_detection/
-├── app/                 # FastAPI prediction service and Streamlit dashboard
-├── data/
-│   ├── raw/              # Local PaySim CSV; not uploaded to GitHub
-│   └── processed/        # Generated features; not uploaded to GitHub
 ├── docs/                 # Project explanation and API guide
 ├── models/               # Locally saved model; not uploaded to GitHub
 ├── notebooks/            # Four project notebooks, in run order
 ├── reports/              # Small model summary used by the dashboard
 ├── screenshots/          # Project screenshots
+├── src/                  # Small shared project package
+├── tests/                # Test folder
+├── app/                  # FastAPI prediction service and Streamlit dashboard
+├── data/
+│   ├── raw/              # Local PaySim CSV; not uploaded to GitHub
+│   └── processed/        # Generated features; not uploaded to GitHub
 ├── requirements.txt
 └── README.md
 ```
