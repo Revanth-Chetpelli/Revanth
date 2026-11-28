@@ -48,6 +48,6 @@ The weekly baseline had the lowest error on this holdout. The dashboard lets you
 - `urban github/`: saved dashboard screenshots.
 - `data/raw/` and `data/processed/`: local data files, excluded from GitHub.
 
-This project folder is the refreshed Urban Mobility version in this repository: [Urban Mobility project files](https://github.com/Revanth-Chetpelli/Revanth/tree/main/projects/urban_mobility).
+This is the refreshed Urban Mobility project in the repository: [Urban Mobility project files](https://github.com/Revanth-Chetpelli/Revanth/tree/main/projects/urban_mobility).
 
 This is a historical one-week comparison, not a live taxi demand service. January 2024 results should not be treated as current forecasts.
