@@ -1,0 +1,40 @@
+{
+  "selected_model": "Tabular XGBoost",
+  "test_transactions": 89466,
+  "fraud_cases": 1252,
+  "fraud_rate": 0.01399414302640109,
+  "tabular_test_average_precision": 0.990076,
+  "graph_test_average_precision": 0.98981,
+  "fraud_by_type": [
+    {
+      "type": "CASH_IN",
+      "transactions": 20713,
+      "fraud_cases": 0,
+      "fraud_rate": 0.0
+    },
+    {
+      "type": "CASH_OUT",
+      "transactions": 29152,
+      "fraud_cases": 626,
+      "fraud_rate": 0.02147365532381998
+    },
+    {
+      "type": "DEBIT",
+      "transactions": 712,
+      "fraud_cases": 0,
+      "fraud_rate": 0.0
+    },
+    {
+      "type": "PAYMENT",
+      "transactions": 30062,
+      "fraud_cases": 0,
+      "fraud_rate": 0.0
+    },
+    {
+      "type": "TRANSFER",
+      "transactions": 8827,
+      "fraud_cases": 626,
+      "fraud_rate": 0.07091877194969978
+    }
+  ]
+}

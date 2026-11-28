@@ -1,0 +1,9 @@
+pandas
+ipykernel
+scikit-learn
+xgboost
+joblib
+fastapi
+uvicorn
+streamlit
+requests

@@ -1,0 +1,10 @@
+pandas
+pyarrow
+scikit-learn
+lightgbm
+xgboost
+ipykernel
+fastapi
+uvicorn
+streamlit
+requests
